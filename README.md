@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./mariam_banner.png" width="100%" />
+</p>
+
 # Mariam Mohamed Ali
 
 ### `Cybersecurity Student | Networking Enthusiast | Developer`
