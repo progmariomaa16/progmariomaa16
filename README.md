@@ -1,7 +1,7 @@
 
 <!-- BANNER -->
 <p align="center">
-  <img src="./banner.gif" width="100%" alt="Mariam Mohamed Ali - Animated Ocean Banner"/>
+  <img src="./image.jpeg" width="100%" alt="Mariam Mohamed Ali - Animated Ocean Banner"/>
 </p>
 
 <h2 align="center">About Me</h2>
